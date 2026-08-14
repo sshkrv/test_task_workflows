@@ -1,0 +1,14 @@
+# Python
+backend/.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Local database
+backend/assets.db
+
+# OS
+.DS_Store
+
+# The assessment brief is not part of the submission
+Coding_Assessment.pdf
